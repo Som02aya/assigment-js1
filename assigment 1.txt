@@ -1,0 +1,18 @@
+1-for each is effictive when you don't want to stop the loop and want to run and see results to every item ,for of is effective when i can stop or breaking the loop or skip items
+2-hoisting is moveing the declaration to the top of the scope
+example: a var can be used before it’s written
+console.log(x); this will gives undefined 
+var x = 5;
+tdz happens with let and const they hoisted but can't be used before the line they declared in
+console.log(y); error 
+let y = 10;
+3-== compares values
+=== compares value and type
+3==3 true
+3==="3" false type is different
+4-try helps code to run even we have an erorr catchrun instead of making crash for app in async erorr can happen at any time try and catch handel this erorr
+5-type conversion: I change the type by myself
+Number("10"); 10 will be num instead of being string
+type coercion: compiler changes the type automatically
+"10" + 2; this will gives 102
+
